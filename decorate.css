@@ -1,0 +1,11 @@
+h1{
+    padding:50px;
+    border:10px dashed red;
+    margin:50px;
+}
+img{
+    src:C:\Users\ASUS\OneDrive\Pictures\Screenshots\dreamstime_m_175599472-scaled.jpg;
+    width:200;
+    height:250px;
+    float: right
+}
